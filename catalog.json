@@ -1,0 +1,886 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-30T23:00:41Z",
+  "version": "d10bffd23045",
+  "counts": {
+    "zh": 16,
+    "en": 5
+  },
+  "zh": [
+    {
+      "id": "FN-B-0001",
+      "text": "曾经沧海难为水",
+      "char_count": 7,
+      "language": "zh-Hans",
+      "voice": [
+        "B"
+      ],
+      "status": "verified",
+      "source_type": "public_domain",
+      "author": "元稹",
+      "work": "离思五首·其四",
+      "primary_mood": "想念",
+      "moods": [
+        "温柔"
+      ],
+      "scenes": [
+        "情侣",
+        "海边",
+        "人像"
+      ],
+      "time_cue": "any",
+      "people": "any",
+      "setting": "any",
+      "tone": [
+        "cool",
+        "film"
+      ],
+      "sentence_form": [
+        "classical",
+        "written"
+      ],
+      "directness": 1,
+      "not_for": [
+        "crowd",
+        "party",
+        "work",
+        "sport"
+      ],
+      "cliche_risk": 1,
+      "overused": true,
+      "sensitive": []
+    },
+    {
+      "id": "FN-B-0002",
+      "text": "只愿君心似我心，定不负相思意",
+      "char_count": 14,
+      "language": "zh-Hans",
+      "voice": [
+        "B"
+      ],
+      "status": "verified",
+      "source_type": "public_domain",
+      "author": "李之仪",
+      "work": "卜算子·我住长江头",
+      "primary_mood": "温柔",
+      "moods": [
+        "期待"
+      ],
+      "scenes": [
+        "情侣",
+        "人像"
+      ],
+      "time_cue": "any",
+      "people": "any",
+      "setting": "any",
+      "tone": [
+        "warm",
+        "film"
+      ],
+      "sentence_form": [
+        "classical",
+        "written",
+        "first_person"
+      ],
+      "directness": 2,
+      "not_for": [
+        "crowd",
+        "party",
+        "work",
+        "sport"
+      ],
+      "cliche_risk": 1,
+      "overused": false,
+      "sensitive": []
+    },
+    {
+      "id": "FN-B-0003",
+      "text": "柔情似水，佳期如梦",
+      "char_count": 9,
+      "language": "zh-Hans",
+      "voice": [
+        "B"
+      ],
+      "status": "verified",
+      "source_type": "public_domain",
+      "author": "秦观",
+      "work": "鹊桥仙·纤云弄巧",
+      "primary_mood": "温柔",
+      "moods": [
+        "愉快"
+      ],
+      "scenes": [
+        "情侣",
+        "海边"
+      ],
+      "time_cue": "any",
+      "people": "any",
+      "setting": "any",
+      "tone": [
+        "warm",
+        "film"
+      ],
+      "sentence_form": [
+        "classical",
+        "written"
+      ],
+      "directness": 1,
+      "not_for": [
+        "crowd",
+        "party",
+        "work",
+        "sport"
+      ],
+      "cliche_risk": 1,
+      "overused": false,
+      "sensitive": []
+    },
+    {
+      "id": "FN-B-0004",
+      "text": "愿逐月华流照君",
+      "char_count": 7,
+      "language": "zh-Hans",
+      "voice": [
+        "B"
+      ],
+      "status": "verified",
+      "source_type": "public_domain",
+      "author": "张若虚",
+      "work": "春江花月夜",
+      "primary_mood": "想念",
+      "moods": [
+        "温柔"
+      ],
+      "scenes": [
+        "情侣",
+        "户外"
+      ],
+      "time_cue": "any",
+      "people": "any",
+      "setting": "any",
+      "tone": [
+        "cool",
+        "film"
+      ],
+      "sentence_form": [
+        "classical",
+        "first_person"
+      ],
+      "directness": 1,
+      "not_for": [
+        "crowd",
+        "party",
+        "work",
+        "sport"
+      ],
+      "cliche_risk": 1,
+      "overused": false,
+      "sensitive": []
+    },
+    {
+      "id": "FN-B-0005",
+      "text": "心有灵犀一点通",
+      "char_count": 7,
+      "language": "zh-Hans",
+      "voice": [
+        "B"
+      ],
+      "status": "verified",
+      "source_type": "public_domain",
+      "author": "李商隐",
+      "work": "无题·昨夜星辰昨夜风",
+      "primary_mood": "温柔",
+      "moods": [
+        "满足"
+      ],
+      "scenes": [
+        "情侣",
+        "人像"
+      ],
+      "time_cue": "any",
+      "people": "any",
+      "setting": "any",
+      "tone": [
+        "warm",
+        "film"
+      ],
+      "sentence_form": [
+        "classical",
+        "written"
+      ],
+      "directness": 1,
+      "not_for": [
+        "crowd",
+        "party",
+        "work",
+        "sport"
+      ],
+      "cliche_risk": 1,
+      "overused": true,
+      "sensitive": []
+    },
+    {
+      "id": "FN-B-0006",
+      "text": "最是那一低头的温柔",
+      "char_count": 9,
+      "language": "zh-Hans",
+      "voice": [
+        "B"
+      ],
+      "status": "verified",
+      "source_type": "public_domain",
+      "author": "徐志摩",
+      "work": "沙扬娜拉一首——赠日本女郎",
+      "primary_mood": "温柔",
+      "moods": [
+        "愉快"
+      ],
+      "scenes": [
+        "情侣",
+        "人像"
+      ],
+      "time_cue": "any",
+      "people": "any",
+      "setting": "any",
+      "tone": [
+        "warm",
+        "film"
+      ],
+      "sentence_form": [
+        "written",
+        "impersonal"
+      ],
+      "directness": 1,
+      "not_for": [
+        "crowd",
+        "party",
+        "work",
+        "sport"
+      ],
+      "cliche_risk": 1,
+      "overused": false,
+      "sensitive": []
+    },
+    {
+      "id": "FN-B-0007",
+      "text": "海内存知己，天涯若比邻",
+      "char_count": 11,
+      "language": "zh-Hans",
+      "voice": [
+        "B"
+      ],
+      "status": "verified",
+      "source_type": "public_domain",
+      "author": "王勃",
+      "work": "送杜少府之任蜀州",
+      "primary_mood": "温柔",
+      "moods": [
+        "满足"
+      ],
+      "scenes": [
+        "朋友",
+        "旅行途中"
+      ],
+      "time_cue": "any",
+      "people": "friends",
+      "setting": "any",
+      "tone": [
+        "warm",
+        "film"
+      ],
+      "sentence_form": [
+        "classical",
+        "written"
+      ],
+      "directness": 1,
+      "not_for": [
+        "work",
+        "sport"
+      ],
+      "cliche_risk": 1,
+      "overused": true,
+      "sensitive": []
+    },
+    {
+      "id": "FN-B-0008",
+      "text": "相逢意气为君饮",
+      "char_count": 7,
+      "language": "zh-Hans",
+      "voice": [
+        "B"
+      ],
+      "status": "verified",
+      "source_type": "public_domain",
+      "author": "王维",
+      "work": "少年行四首·其一",
+      "primary_mood": "愉快",
+      "moods": [
+        "满足"
+      ],
+      "scenes": [
+        "朋友",
+        "聚会",
+        "餐厅饭店"
+      ],
+      "time_cue": "any",
+      "people": "friends",
+      "setting": "any",
+      "tone": [
+        "warm",
+        "film"
+      ],
+      "sentence_form": [
+        "classical",
+        "written"
+      ],
+      "directness": 1,
+      "not_for": [
+        "work",
+        "sport"
+      ],
+      "cliche_risk": 1,
+      "overused": false,
+      "sensitive": []
+    },
+    {
+      "id": "FN-B-0009",
+      "text": "把酒祝东风，且共从容",
+      "char_count": 10,
+      "language": "zh-Hans",
+      "voice": [
+        "B"
+      ],
+      "status": "verified",
+      "source_type": "public_domain",
+      "author": "欧阳修",
+      "work": "浪淘沙·把酒祝东风",
+      "primary_mood": "松弛",
+      "moods": [
+        "愉快"
+      ],
+      "scenes": [
+        "朋友",
+        "聚会",
+        "餐厅饭店"
+      ],
+      "time_cue": "any",
+      "people": "friends",
+      "setting": "any",
+      "tone": [
+        "warm",
+        "film"
+      ],
+      "sentence_form": [
+        "classical",
+        "written"
+      ],
+      "directness": 1,
+      "not_for": [
+        "work",
+        "sport"
+      ],
+      "cliche_risk": 1,
+      "overused": false,
+      "sensitive": []
+    },
+    {
+      "id": "FN-B-0010",
+      "text": "过门更相呼，有酒斟酌之",
+      "char_count": 11,
+      "language": "zh-Hans",
+      "voice": [
+        "B"
+      ],
+      "status": "verified",
+      "source_type": "public_domain",
+      "author": "陶渊明",
+      "work": "移居二首·其二",
+      "primary_mood": "松弛",
+      "moods": [
+        "愉快"
+      ],
+      "scenes": [
+        "朋友",
+        "聚会"
+      ],
+      "time_cue": "any",
+      "people": "friends",
+      "setting": "any",
+      "tone": [
+        "warm",
+        "film"
+      ],
+      "sentence_form": [
+        "classical",
+        "written"
+      ],
+      "directness": 0,
+      "not_for": [
+        "work",
+        "sport"
+      ],
+      "cliche_risk": 1,
+      "overused": false,
+      "sensitive": []
+    },
+    {
+      "id": "FN-B-0011",
+      "text": "会须一饮三百杯",
+      "char_count": 7,
+      "language": "zh-Hans",
+      "voice": [
+        "B"
+      ],
+      "status": "verified",
+      "source_type": "public_domain",
+      "author": "李白",
+      "work": "将进酒",
+      "primary_mood": "愉快",
+      "moods": [
+        "满足"
+      ],
+      "scenes": [
+        "朋友",
+        "聚会",
+        "餐厅饭店"
+      ],
+      "time_cue": "any",
+      "people": "friends",
+      "setting": "any",
+      "tone": [
+        "warm",
+        "film"
+      ],
+      "sentence_form": [
+        "classical",
+        "written",
+        "exclamation"
+      ],
+      "directness": 1,
+      "not_for": [
+        "work",
+        "sport"
+      ],
+      "cliche_risk": 1,
+      "overused": false,
+      "sensitive": []
+    },
+    {
+      "id": "FN-B-0012",
+      "text": "落地为兄弟，何必骨肉亲",
+      "char_count": 11,
+      "language": "zh-Hans",
+      "voice": [
+        "B"
+      ],
+      "status": "verified",
+      "source_type": "public_domain",
+      "author": "陶渊明",
+      "work": "杂诗十二首·其一",
+      "primary_mood": "温柔",
+      "moods": [
+        "满足"
+      ],
+      "scenes": [
+        "朋友",
+        "聚会",
+        "旅行途中"
+      ],
+      "time_cue": "any",
+      "people": "friends",
+      "setting": "any",
+      "tone": [
+        "warm",
+        "film"
+      ],
+      "sentence_form": [
+        "classical",
+        "written"
+      ],
+      "directness": 1,
+      "not_for": [
+        "work",
+        "sport"
+      ],
+      "cliche_risk": 1,
+      "overused": false,
+      "sensitive": []
+    },
+    {
+      "id": "FN-B-0013",
+      "text": "烫屁股。",
+      "char_count": 4,
+      "language": "zh-Hans",
+      "voice": [
+        "B"
+      ],
+      "status": "verified",
+      "source_type": "original",
+      "author": "Ringo",
+      "work": null,
+      "primary_mood": "愉快",
+      "moods": [
+        "松弛"
+      ],
+      "scenes": [
+        "朋友",
+        "聚会",
+        "户外"
+      ],
+      "time_cue": "night",
+      "people": "friends",
+      "setting": "outdoor",
+      "tone": [
+        "bw",
+        "dark",
+        "grain",
+        "film"
+      ],
+      "sentence_form": [
+        "spoken",
+        "ellipsis"
+      ],
+      "directness": 0,
+      "not_for": [
+        "work",
+        "sport",
+        "portrait"
+      ],
+      "cliche_risk": 0,
+      "overused": false,
+      "sensitive": []
+    },
+    {
+      "id": "FN-B-0014",
+      "text": "车如流水马如龙",
+      "char_count": 7,
+      "language": "zh-Hans",
+      "voice": [
+        "B"
+      ],
+      "status": "verified",
+      "source_type": "public_domain",
+      "author": "李煜",
+      "work": "望江南·多少恨",
+      "primary_mood": "愉快",
+      "moods": [
+        "放空"
+      ],
+      "scenes": [
+        "街边",
+        "户外"
+      ],
+      "time_cue": "any",
+      "people": "crowd",
+      "setting": "outdoor",
+      "tone": [
+        "film",
+        "warm"
+      ],
+      "sentence_form": [
+        "classical",
+        "written"
+      ],
+      "directness": 1,
+      "not_for": [
+        "work",
+        "sport",
+        "food"
+      ],
+      "cliche_risk": 1,
+      "overused": true,
+      "sensitive": []
+    },
+    {
+      "id": "FN-B-0015",
+      "text": "人声鼓吹，如沸如撼",
+      "char_count": 9,
+      "language": "zh-Hans",
+      "voice": [
+        "B"
+      ],
+      "status": "verified",
+      "source_type": "public_domain",
+      "author": "张岱",
+      "work": "西湖七月半",
+      "primary_mood": "愉快",
+      "moods": [
+        "放空"
+      ],
+      "scenes": [
+        "街边",
+        "人像",
+        "户外"
+      ],
+      "time_cue": "any",
+      "people": "crowd",
+      "setting": "outdoor",
+      "tone": [
+        "film",
+        "grain"
+      ],
+      "sentence_form": [
+        "classical",
+        "written"
+      ],
+      "directness": 0,
+      "not_for": [
+        "work",
+        "sport",
+        "food"
+      ],
+      "cliche_risk": 1,
+      "overused": false,
+      "sensitive": []
+    },
+    {
+      "id": "FN-B-0016",
+      "text": "游人往来，纷错如织",
+      "char_count": 9,
+      "language": "zh-Hans",
+      "voice": [
+        "B"
+      ],
+      "status": "verified",
+      "source_type": "public_domain",
+      "author": "袁宏道",
+      "work": "虎丘记",
+      "primary_mood": "愉快",
+      "moods": [
+        "松弛"
+      ],
+      "scenes": [
+        "街边",
+        "旅行途中",
+        "户外"
+      ],
+      "time_cue": "any",
+      "people": "crowd",
+      "setting": "outdoor",
+      "tone": [
+        "film",
+        "warm"
+      ],
+      "sentence_form": [
+        "classical",
+        "written"
+      ],
+      "directness": 0,
+      "not_for": [
+        "work",
+        "sport",
+        "food"
+      ],
+      "cliche_risk": 1,
+      "overused": false,
+      "sensitive": []
+    }
+  ],
+  "en": [
+    {
+      "id": "FN-EN-B-0001",
+      "text": "Sea salt on her lips.",
+      "char_count": 21,
+      "language": "en",
+      "voice": [
+        "B"
+      ],
+      "status": "verified",
+      "source_type": "original",
+      "author": "Ringo",
+      "work": null,
+      "primary_mood": "温柔",
+      "moods": [
+        "松弛"
+      ],
+      "scenes": [
+        "情侣",
+        "海边",
+        "户外"
+      ],
+      "time_cue": "day",
+      "people": "any",
+      "setting": "outdoor",
+      "tone": [
+        "bright",
+        "warm",
+        "film"
+      ],
+      "sentence_form": [
+        "noun_phrase",
+        "impersonal"
+      ],
+      "directness": 1,
+      "not_for": [
+        "crowd",
+        "party",
+        "work",
+        "sport"
+      ],
+      "cliche_risk": 0,
+      "overused": false,
+      "sensitive": []
+    },
+    {
+      "id": "FN-EN-B-0002",
+      "text": "We few, we happy few",
+      "char_count": 20,
+      "language": "en",
+      "voice": [
+        "B"
+      ],
+      "status": "verified",
+      "source_type": "public_domain",
+      "author": "William Shakespeare",
+      "work": "Henry V",
+      "primary_mood": "愉快",
+      "moods": [
+        "满足"
+      ],
+      "scenes": [
+        "朋友",
+        "聚会"
+      ],
+      "time_cue": "any",
+      "people": "friends",
+      "setting": "any",
+      "tone": [
+        "warm",
+        "film"
+      ],
+      "sentence_form": [
+        "written",
+        "first_person"
+      ],
+      "directness": 1,
+      "not_for": [
+        "work",
+        "sport"
+      ],
+      "cliche_risk": 1,
+      "overused": false,
+      "sensitive": []
+    },
+    {
+      "id": "FN-EN-B-0003",
+      "text": "We band of brothers",
+      "char_count": 19,
+      "language": "en",
+      "voice": [
+        "B"
+      ],
+      "status": "verified",
+      "source_type": "public_domain",
+      "author": "William Shakespeare",
+      "work": "Henry V",
+      "primary_mood": "温柔",
+      "moods": [
+        "满足"
+      ],
+      "scenes": [
+        "朋友",
+        "聚会"
+      ],
+      "time_cue": "any",
+      "people": "friends",
+      "setting": "any",
+      "tone": [
+        "warm",
+        "film"
+      ],
+      "sentence_form": [
+        "written",
+        "first_person"
+      ],
+      "directness": 1,
+      "not_for": [
+        "work",
+        "sport"
+      ],
+      "cliche_risk": 1,
+      "overused": false,
+      "sensitive": []
+    },
+    {
+      "id": "FN-EN-B-0004",
+      "text": "No man is an island",
+      "char_count": 19,
+      "language": "en",
+      "voice": [
+        "B"
+      ],
+      "status": "verified",
+      "source_type": "public_domain",
+      "author": "John Donne",
+      "work": "Devotions upon Emergent Occasions, Meditation XVII",
+      "primary_mood": "温柔",
+      "moods": [
+        "满足"
+      ],
+      "scenes": [
+        "朋友",
+        "聚会"
+      ],
+      "time_cue": "any",
+      "people": "any",
+      "setting": "any",
+      "tone": [
+        "warm",
+        "film"
+      ],
+      "sentence_form": [
+        "written",
+        "impersonal"
+      ],
+      "directness": 1,
+      "not_for": [
+        "work",
+        "sport"
+      ],
+      "cliche_risk": 1,
+      "overused": false,
+      "sensitive": []
+    },
+    {
+      "id": "FN-EN-B-0005",
+      "text": "All the world's a stage",
+      "char_count": 23,
+      "language": "en",
+      "voice": [
+        "B"
+      ],
+      "status": "verified",
+      "source_type": "public_domain",
+      "author": "William Shakespeare",
+      "work": "As You Like It",
+      "primary_mood": "放空",
+      "moods": [
+        "愉快"
+      ],
+      "scenes": [
+        "街边",
+        "人像"
+      ],
+      "time_cue": "any",
+      "people": "crowd",
+      "setting": "outdoor",
+      "tone": [
+        "film",
+        "warm"
+      ],
+      "sentence_form": [
+        "written",
+        "impersonal"
+      ],
+      "directness": 0,
+      "not_for": [
+        "work",
+        "sport",
+        "food"
+      ],
+      "cliche_risk": 1,
+      "overused": true,
+      "sensitive": []
+    }
+  ]
+}

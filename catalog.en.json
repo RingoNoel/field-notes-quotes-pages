@@ -1,0 +1,207 @@
+[
+  {
+    "id": "FN-EN-B-0001",
+    "text": "Sea salt on her lips.",
+    "char_count": 21,
+    "language": "en",
+    "voice": [
+      "B"
+    ],
+    "status": "verified",
+    "source_type": "original",
+    "author": "Ringo",
+    "work": null,
+    "primary_mood": "温柔",
+    "moods": [
+      "松弛"
+    ],
+    "scenes": [
+      "情侣",
+      "海边",
+      "户外"
+    ],
+    "time_cue": "day",
+    "people": "any",
+    "setting": "outdoor",
+    "tone": [
+      "bright",
+      "warm",
+      "film"
+    ],
+    "sentence_form": [
+      "noun_phrase",
+      "impersonal"
+    ],
+    "directness": 1,
+    "not_for": [
+      "crowd",
+      "party",
+      "work",
+      "sport"
+    ],
+    "cliche_risk": 0,
+    "overused": false,
+    "sensitive": []
+  },
+  {
+    "id": "FN-EN-B-0002",
+    "text": "We few, we happy few",
+    "char_count": 20,
+    "language": "en",
+    "voice": [
+      "B"
+    ],
+    "status": "verified",
+    "source_type": "public_domain",
+    "author": "William Shakespeare",
+    "work": "Henry V",
+    "primary_mood": "愉快",
+    "moods": [
+      "满足"
+    ],
+    "scenes": [
+      "朋友",
+      "聚会"
+    ],
+    "time_cue": "any",
+    "people": "friends",
+    "setting": "any",
+    "tone": [
+      "warm",
+      "film"
+    ],
+    "sentence_form": [
+      "written",
+      "first_person"
+    ],
+    "directness": 1,
+    "not_for": [
+      "work",
+      "sport"
+    ],
+    "cliche_risk": 1,
+    "overused": false,
+    "sensitive": []
+  },
+  {
+    "id": "FN-EN-B-0003",
+    "text": "We band of brothers",
+    "char_count": 19,
+    "language": "en",
+    "voice": [
+      "B"
+    ],
+    "status": "verified",
+    "source_type": "public_domain",
+    "author": "William Shakespeare",
+    "work": "Henry V",
+    "primary_mood": "温柔",
+    "moods": [
+      "满足"
+    ],
+    "scenes": [
+      "朋友",
+      "聚会"
+    ],
+    "time_cue": "any",
+    "people": "friends",
+    "setting": "any",
+    "tone": [
+      "warm",
+      "film"
+    ],
+    "sentence_form": [
+      "written",
+      "first_person"
+    ],
+    "directness": 1,
+    "not_for": [
+      "work",
+      "sport"
+    ],
+    "cliche_risk": 1,
+    "overused": false,
+    "sensitive": []
+  },
+  {
+    "id": "FN-EN-B-0004",
+    "text": "No man is an island",
+    "char_count": 19,
+    "language": "en",
+    "voice": [
+      "B"
+    ],
+    "status": "verified",
+    "source_type": "public_domain",
+    "author": "John Donne",
+    "work": "Devotions upon Emergent Occasions, Meditation XVII",
+    "primary_mood": "温柔",
+    "moods": [
+      "满足"
+    ],
+    "scenes": [
+      "朋友",
+      "聚会"
+    ],
+    "time_cue": "any",
+    "people": "any",
+    "setting": "any",
+    "tone": [
+      "warm",
+      "film"
+    ],
+    "sentence_form": [
+      "written",
+      "impersonal"
+    ],
+    "directness": 1,
+    "not_for": [
+      "work",
+      "sport"
+    ],
+    "cliche_risk": 1,
+    "overused": false,
+    "sensitive": []
+  },
+  {
+    "id": "FN-EN-B-0005",
+    "text": "All the world's a stage",
+    "char_count": 23,
+    "language": "en",
+    "voice": [
+      "B"
+    ],
+    "status": "verified",
+    "source_type": "public_domain",
+    "author": "William Shakespeare",
+    "work": "As You Like It",
+    "primary_mood": "放空",
+    "moods": [
+      "愉快"
+    ],
+    "scenes": [
+      "街边",
+      "人像"
+    ],
+    "time_cue": "any",
+    "people": "crowd",
+    "setting": "outdoor",
+    "tone": [
+      "film",
+      "warm"
+    ],
+    "sentence_form": [
+      "written",
+      "impersonal"
+    ],
+    "directness": 0,
+    "not_for": [
+      "work",
+      "sport",
+      "food"
+    ],
+    "cliche_risk": 1,
+    "overused": true,
+    "sensitive": []
+  }
+]
